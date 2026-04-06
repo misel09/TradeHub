@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "719683606234",
+    "project_id": "tradehub-496d8",
+    "storage_bucket": "tradehub-496d8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:719683606234:android:7e417eed0b8bfa50c0b7e3",
+        "android_client_info": {
+          "package_name": "com.tradehub.tradehub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaJL51xuBvOuIIODYXjNyNNVneN6sRlC0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
